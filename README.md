@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋, I'm Bhoomika Chikkannavar
 
-<!--
-**bhoomikabhoomika453-web/bhoomikabhoomika453-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering (ECE) Student
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- 🌱 Currently learning Verilog HDL, Python, and DSA
+- 💡 Interested in VLSI Design, Digital Electronics, Embedded Systems, and Core Electronics
+- 🎯 Looking for internship opportunities in VLSI and Embedded Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Verilog HDL
+- Python
+- C Programming
+- Digital Electronics
+- Analog Electronics
+- 8051 Microcontroller
+
+## 📚 Currently Working On
+- VLSI Projects
+- Python Projects
+- Digital Design
+- DSA Practice
+
+## 📫 Connect with me
+- GitHub: https://github.com/bhoomikabhoomika453-web
